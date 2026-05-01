@@ -138,7 +138,7 @@ Since this is a static website, no server or installation is needed.
 
 This site is deployed via **GitHub Pages**. See the step-by-step guide in the repository's [deployment instructions](#) or follow the guide provided separately.
 
-**Live URL:** `https://battejeanpaulreuben-coder.github.io/<repository-name>/`
+**Live URL:** `https://battejeanpaulreuben-coder.github.io/asaba-school-masindi/`
 
 ---
 
